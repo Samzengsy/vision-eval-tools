@@ -1,0 +1,8 @@
+requests>=2.0
+Pillow>=9.0
+tqdm>=4.0
+opencv-python>=4.7
+numpy>=1.23
+matplotlib>=3.7
+scikit-learn>=1.2
+imgviz>=1.7
